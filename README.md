@@ -1,5 +1,9 @@
 # Productivity Tools
 
+![Terminal demo of timetable-to-ics: three weekly classes become 24 calendar events and the check passes](assets/demo.gif)
+
+<sub>One of the four, [timetable-to-ics](skills/timetable-to-ics), on an invented timetable.</sub>
+
 Four AI skills for the small jobs that eat a week: turning a timetable screenshot into a calendar, a lecture into study notes, a video into answers, and a job posting into a finished application. Each one is a plain Markdown prompt (`SKILL.md`) in the open [Agent Skills](https://agentskills.io) format, two with a Python script, so they work with Claude, Codex, Gemini, Copilot, Cursor or any capable model.
 
 [Skills](#skills) · [Install](#install) · [Layout](#layout) · [Licence](#licence)
